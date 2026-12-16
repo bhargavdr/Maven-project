@@ -92,8 +92,9 @@ body {
 }
 
 .hero h1 {
-    font-size: 3.75rem;
+    font-size: 2.75rem;
     line-height: 1.2;
+    color: black;
     max-width: 700px;
     margin-bottom: 1.25rem;
 }
